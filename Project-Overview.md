@@ -11,4 +11,4 @@ This project involves gesture recognition using a mmWave Radar. This will also c
 5. GUI must allow to select one person to do gesture recognition on, when multiple people are in range.
 
 # System Overview
-
+![System Overview](https://github.com/ryanlederhose/Kratos-Red/blob/main/milestone_diagrams/346088152_790128952388058_4998751319877055324_n.png)
