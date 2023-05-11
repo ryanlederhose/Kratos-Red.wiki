@@ -19,6 +19,7 @@
 ### Hayden Doyle (46426028)
     - Initialising MQTT network
     - Writing PC GUI to display raw and processed data
+    - Web Dashboard Integration
     
 ### Dominic Roelfes ()
     - mm-wave interfacing
