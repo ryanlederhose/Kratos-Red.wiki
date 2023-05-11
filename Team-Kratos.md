@@ -24,5 +24,6 @@
 ### Dominic Roelfes ()
     - mm-wave interfacing
     - Constructing the ML pipeline
+    - HID Gesture Control
 
 
