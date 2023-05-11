@@ -3,10 +3,10 @@ This project involves gesture recognition using a mmWave Radar. This will also c
 
 # Key Performance Indicators
 
-1. <2 second latency
-2. Accuracy: How often it can recognise a gesture
+1. Less than 2 second latency sending information to the MQTT dashboard
+2. Greater than 80% accuracy in recognising left, right, up and down gestures.
 3. Have consistency in recognition between different people 
-4. <25cm accuracy localisation of a person
-5. GUI must accurately allow to select one person to choose to do gesture recognition on, when multiple people are in range.
+4. Less than 25cm error in localisation of a person/s
+5. GUI must allow to select one person to do gesture recognition on, when multiple people are in range.
 
 # System Overview
