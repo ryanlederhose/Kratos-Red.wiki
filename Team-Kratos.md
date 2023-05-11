@@ -4,7 +4,7 @@
 ![Hayden](https://media.licdn.com/dms/image/C4D03AQF9FmP1Vq681Q/profile-displayphoto-shrink_400_400/0/1656995554825?e=1689206400&v=beta&t=pH_zMo4WCLh0Zc44BDoWKe37R7P0pJnUd6W1UOPG-7I)
 ![Sean](https://scontent.fcbr1-1.fna.fbcdn.net/v/t39.30808-1/331870588_1315268172382355_1743415448430785558_n.jpg?stp=c25.17.270.270a_dst-jpg_p320x320&_nc_cat=111&ccb=1-7&_nc_sid=7206a8&_nc_ohc=m2KnMEwizQcAX_KK4_Y&_nc_ht=scontent.fcbr1-1.fna&oh=00_AfAZ4didleW0zCHaZcFS37N5QRr4_Hfo0RUBs-uTdQIfrw&oe=64623DA8)
 
-### Ryan Lederhose ()
+### Ryan Lederhose (45836705)
     - Writing code to interface Raspberry Pi and NRF Dongle
     - Writing code to signal gestures on the Adafruit Matrix
     - Receiving host PC data on NRF Dongle
