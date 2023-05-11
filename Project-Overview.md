@@ -13,8 +13,9 @@ This project involves gesture recognition using a mmWave Radar. This will also c
 # System Overview
 ![System Overview](https://github.com/ryanlederhose/Kratos-Red/blob/main/milestone_diagrams/346088152_790128952388058_4998751319877055324_n.png)
 
-# Sensor Integration
+# Sensor & Systems Integration
+![Integration](https://github.com/ryanlederhose/Kratos-Red/blob/main/milestone_diagrams/346097200_628780312454139_4859100898664140712_n.png)
 
-![Sensor Integration](https://github.com/ryanlederhose/Kratos-Red/blob/main/milestone_diagrams/wireless%20communication%20protocol.pdf)
+# Wireless Network Communications
+![Communitions](https://github.com/ryanlederhose/Kratos-Red/blob/main/milestone_diagrams/Screenshot%202023-05-11%20200210.png)
 
-# 
