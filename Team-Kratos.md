@@ -21,7 +21,7 @@
     - Writing PC GUI to display raw and processed data
     - Web Dashboard Integration
     
-### Dominic Roelfes ()
+### Dominic Roelfes (45804870)
     - mm-wave interfacing
     - Constructing the ML pipeline
     - HID Gesture Control
