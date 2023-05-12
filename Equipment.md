@@ -4,3 +4,4 @@ The project will require the following equipment:
 * Raspberry Pi Model 3
 * Linux PC
 * nRF Dongle
+* Adafruit 32 x 32 LED Matrix
